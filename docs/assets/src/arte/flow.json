@@ -1,0 +1,93 @@
+[
+  {
+    "name": "cover",
+    "prompt": "Punk collage illustration, ultra wide 16:9. A wild-eyed hyena director bursts out of a retro television, holding a clapperboard with blank panels in one hand and a glowing red play-shaped triangle in the other; film strips and torn paper fly to the right. Leave the left 45 percent of the frame as calm flat color for a title, with an empty quiet area in the lower left corner; all action stays on the right. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "cfaa400e-1d68-4a32-9eef-99c488a542c3",
+    "source": "flow-cfaa400e-1d68-4a32-9eef-99c488a542c3.jpg",
+    "output": [
+      "cover.gif",
+      "cover-still.webp"
+    ]
+  },
+  {
+    "name": "what-it-does",
+    "prompt": "Pop art screenprint illustration, wide 16:9. An octopus producer at a studio desk scores a blank card, trims a film strip, sketches a thumbnail with plain shapes and holds a stopwatch at the same time. Front view, halftone spotlight. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "ca0e2283-5401-461f-8a0c-9a0e417f42e2",
+    "source": "flow-ca0e2283-5401-461f-8a0c-9a0e417f42e2.jpg",
+    "output": [
+      "what-it-does.webp"
+    ]
+  },
+  {
+    "name": "eleven-skills",
+    "prompt": "Sticker team photo illustration, wide 16:9. Exactly eleven small robots of different shapes pose in two rows like a football team, each holding a different film tool. Flat coral background, thick white sticker borders. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "a6cc4940-30e1-4c0c-91c1-10c1c8b78318",
+    "source": "flow-a6cc4940-30e1-4c0c-91c1-10c1c8b78318.jpg",
+    "output": [
+      "eleven-skills.webp"
+    ]
+  },
+  {
+    "name": "how-it-works",
+    "prompt": "Paper cut-out illustration, wide 16:9. A rolling ball travels through a marble run past a funnel, a scale and a pair of scissors and stops in front of a small closed red gate held by a serious bulldog. Side view, layered shadows. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "ab5bd355-43bf-4ee8-8e41-511b3e6eab2e",
+    "source": "flow-ab5bd355-43bf-4ee8-8e41-511b3e6eab2e.jpg",
+    "output": [
+      "how-it-works.webp"
+    ]
+  },
+  {
+    "name": "getting-started",
+    "prompt": "Risograph illustration, wide 16:9. A penguin in a flight suit fuels a small rocket shaped like a movie camera from a pump with a coiled hose. Low angle, grainy ink, big halftone sun. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "a1661483-c769-46bc-b37e-c2ca42823328",
+    "source": "flow-a1661483-c769-46bc-b37e-c2ca42823328.jpg",
+    "output": [
+      "getting-started.webp"
+    ]
+  },
+  {
+    "name": "tubemaster",
+    "prompt": "Noir comic illustration in bold flat color, wide 16:9. A badger locksmith holds one ornate key in front of a round vault door with a film reel in its center. Strong diagonal shadow, thick ink. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "b9786c3c-80a2-4ee8-bd21-81f1660b1660",
+    "source": "flow-b9786c3c-80a2-4ee8-bd21-81f1660b1660.jpg",
+    "output": [
+      "tubemaster.webp"
+    ]
+  },
+  {
+    "name": "usage",
+    "prompt": "Pop art comic illustration, wide 16:9. A squid on a skateboard films itself with a selfie stick while riding down a ramp made of film strip. Motion lines, dutch angle. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "223997e4-7761-413d-ade8-4e3e152092fe",
+    "source": "flow-223997e4-7761-413d-ade8-4e3e152092fe.jpg",
+    "output": [
+      "usage.webp"
+    ]
+  },
+  {
+    "name": "safety",
+    "prompt": "Woodcut illustration, wide 16:9. A stern goose crossing guard holds up a blank round stop paddle in front of a red cannon loaded with film cans; the fuse is not lit. Flat cream sky, carved texture. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "8854edbd-3e64-40eb-8777-a3c3edc9eac3",
+    "source": "flow-8854edbd-3e64-40eb-8777-a3c3edc9eac3.jpg",
+    "output": [
+      "safety.webp"
+    ]
+  },
+  {
+    "name": "testing",
+    "prompt": "Punk zine illustration, wide 16:9. A crash-test dummy frog in goggles launches a television down a track toward a wall of pillows while a clipboard mouse watches. Xerox grain, speed lines. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "4bfb22f6-413e-4261-9dfe-d057ca840246",
+    "source": "flow-4bfb22f6-413e-4261-9dfe-d057ca840246.jpg",
+    "output": [
+      "testing.webp"
+    ]
+  },
+  {
+    "name": "credits",
+    "prompt": "Vintage cinema poster illustration, wide 16:9. Five different animals bow on a movie theater stage while curtains made of film strips open; popcorn flies. Theatrical light rays, halftone. Color palette of tomato red, coral pink, charcoal black, cream and a mustard accent. Not realistic. No text, no letters, no numbers, no logos, no watermark.",
+    "job": "300efc01-7b91-4bbb-87e5-dbd49f1778d7",
+    "source": "flow-300efc01-7b91-4bbb-87e5-dbd49f1778d7.jpg",
+    "output": [
+      "credits.webp"
+    ]
+  }
+]

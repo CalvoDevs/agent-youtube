@@ -1,0 +1,112 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "From brief to approval",
+    "output": "workflow.html",
+    "locale": "en",
+    "animation": "none",
+    "feedback_links": false,
+    "quality_profile": "standard",
+    "legend": {
+      "mode": "hidden"
+    }
+  },
+  "lanes": [
+    {
+      "id": "brief",
+      "label": "Brief"
+    },
+    {
+      "id": "draft",
+      "label": "Draft"
+    },
+    {
+      "id": "channel",
+      "label": "Approval"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "delegate",
+      "lane": "brief",
+      "col": 0,
+      "type": "frontend",
+      "label": "Delegate in Pi",
+      "width": 132
+    },
+    {
+      "id": "route",
+      "lane": "brief",
+      "col": 1,
+      "type": "frontend",
+      "label": "Read voice & skill",
+      "width": 144
+    },
+    {
+      "id": "draft",
+      "lane": "draft",
+      "col": 1,
+      "type": "frontend",
+      "label": "Prepare draft",
+      "width": 144
+    },
+    {
+      "id": "check",
+      "lane": "draft",
+      "col": 0,
+      "type": "backend",
+      "label": "Check draft",
+      "width": 132
+    },
+    {
+      "id": "approve",
+      "lane": "channel",
+      "col": 0,
+      "type": "security",
+      "label": "Confirm change",
+      "width": 132
+    },
+    {
+      "id": "mutate",
+      "lane": "channel",
+      "col": 1,
+      "type": "frontend",
+      "label": "Use TubeMaster",
+      "width": 144
+    }
+  ],
+  "edges": [
+    {
+      "from": "delegate",
+      "to": "route",
+      "role": "main"
+    },
+    {
+      "from": "route",
+      "to": "draft",
+      "role": "main",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "draft",
+      "to": "check",
+      "role": "main",
+      "fromSide": "left",
+      "toSide": "right"
+    },
+    {
+      "from": "check",
+      "to": "approve",
+      "role": "main",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "from": "approve",
+      "to": "mutate",
+      "role": "main"
+    }
+  ]
+}

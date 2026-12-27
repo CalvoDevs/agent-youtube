@@ -20,7 +20,7 @@ The installer test checked the filesystem and config changes in a temporary home
 
 ## Spec and tasks
 
-The [ODD task file](../odd/tasks/agent-youtube.md) defines the specs and splits the work into five units:
+The original ODD plan defined the specs and split the work into five units:
 
 | Task | Work |
 | --- | --- |

@@ -1,12 +1,12 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/agent-youtube-logo-white.svg">
-    <img src="docs/brand/agent-youtube-logo.svg" width="244" alt="Agent-Youtube logo">
-  </picture>
-</p>
+<!-- markdownlint-configure-file {"MD013": false, "MD041": false, "MD033": {"allowed_elements": ["a", "b", "br", "code", "details", "h1", "h2", "img", "p", "picture", "source", "sub", "summary"]}} -->
 
 <p align="center">
-  <img src="docs/brand/agent-youtube-icon.svg" width="128" height="128" alt="Agent-Youtube icon: a red play tile with a spark">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/art/cover-still.webp">
+    <img src="docs/assets/art/cover.gif" width="100%" alt="A punk hyena bursts through a red television holding a clapperboard. The Agent-Youtube title and the circular CalvoDev mark sit on the cream paper to the left.">
+  </picture>
+  <br>
+  <sub>Google Flow AI collage with locally set type, a moving paper scrap and play-symbol glint, and the CalvoDev logo. <a href="docs/assets/art/cover-still.webp">Still cover</a>.</sub>
 </p>
 
 <h1 align="center">Agent-Youtube</h1>
@@ -18,30 +18,14 @@
 </p>
 
 <p align="center">
-  <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square"></a>
-  <a href="#the-eleven-skills"><img alt="11 skills" src="https://img.shields.io/badge/11%20skills-FF0033?style=flat-square"></a>
-  <a href="#tubemaster-oauth"><img alt="MCP: TubeMaster" src="https://img.shields.io/badge/MCP-TubeMaster-FF0033?style=flat-square"></a>
-  <img alt="Gentle Shell / Pi subagent" src="https://img.shields.io/badge/Gentle%20Shell%20%2F%20Pi-subagent-24242a?style=flat-square">
-  <img alt="Claude Code skills" src="https://img.shields.io/badge/Claude%20Code-skills-24242a?style=flat-square">
-  <img alt="Python 3 tools: no third-party Python dependencies" src="https://img.shields.io/badge/Python%203%20tools-no%20deps-3776AB?style=flat-square">
-  <a href="docs/methodology.md#real-installation-and-demo"><img alt="Status: local demo verified" src="https://img.shields.io/badge/status-local%20demo%20verified-28734e?style=flat-square"></a>
+  <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-a31e37?style=for-the-badge&amp;labelColor=1a1020"></a>
+  <a href="#the-eleven-skills"><img alt="11 skills" src="https://img.shields.io/badge/11%20skills-FF0033?style=for-the-badge&amp;labelColor=1a1020"></a>
+  <a href="#tubemaster-oauth"><img alt="MCP: TubeMaster" src="https://img.shields.io/badge/MCP-TubeMaster-FF0033?style=for-the-badge&amp;labelColor=1a1020"></a>
+  <img alt="Gentle Shell / Pi subagent" src="https://img.shields.io/badge/Gentle%20Shell%20%2F%20Pi-subagent-423139?style=for-the-badge&amp;labelColor=1a1020">
+  <img alt="Claude Code skills" src="https://img.shields.io/badge/Claude%20Code-skills-423139?style=for-the-badge&amp;labelColor=1a1020">
+  <img alt="Python 3 tools: no third-party Python dependencies" src="https://img.shields.io/badge/Python%203%20tools-no%20deps-a31e37?style=for-the-badge&amp;labelColor=1a1020">
+  <a href="docs/methodology.md#real-installation-and-demo"><img alt="Status: local demo verified" src="https://img.shields.io/badge/status-local%20demo%20verified-8f263c?style=for-the-badge&amp;labelColor=1a1020"></a>
 </p>
-
-<p align="center">
-  <a href="#getting-started">Install</a> ·
-  <a href="docs/methodology.md">Methodology</a> ·
-  <a href="https://github.com/jakeschincariol/youtube-agent-skill">youtube-agent-skill upstream</a> ·
-  <a href="https://github.com/Gentleman-Programming/tubemaster">TubeMaster upstream</a>
-</p>
-
-<p align="center">
-  <img src="docs/assets/cover.png" width="100%" alt="Drafting pipeline for a video about 30 days with AI coding agents: revised hook 67 (WORKABLE), title lint 98 out of 100 with a mobile warning, and no publication">
-  <br>
-  <sub>The drafting demo, illustrated with its recorded hook and title scores. No authenticated channel operations were tested.</sub>
-</p>
-
-> [!NOTE]
-> Agent-Youtube requires your explicit confirmation before it publishes, uploads (even privately), or makes any other change to a channel. Drafting and local checks don't need Google OAuth.
 
 <p align="center">
   <a href="#what-it-does">What it does</a> ·
@@ -55,33 +39,64 @@
   <a href="#methodology">Methodology</a> ·
   <a href="#uninstall">Uninstall</a> ·
   <a href="#credits">Credits</a> ·
-  <a href="#license">License</a>
+  <a href="#license">License</a> ·
+  <a href="#community">Community</a>
 </p>
 
-## What it does
+> [!NOTE]
+> Agent-Youtube requires your explicit confirmation before it publishes, uploads (even privately), or makes any other change to a channel. Drafting and local checks don't need Google OAuth.
+
+<a name="what-it-does"></a>
+<h2 align="center">What it does</h2>
+
+<p align="center">
+  <img src="docs/assets/art/what-it-does.webp" width="540" alt="A coral octopus in headphones trims a film strip, sketches a thumbnail, and holds a stopwatch.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
 
 Give the agent an idea, a draft, or a recording. It can score hooks, lint a title and thumbnail pair, or draft timestamped chapters. The terminal-style screenshots below were rendered from recorded results. Click a preview to read it at full size.
 
-<table>
-  <tr>
-    <td width="50%"><a href="docs/assets/hookscore.png"><img src="docs/assets/hookscore.png" alt="Hook score breakdown with a verdict of 67, WORKABLE"></a></td>
-    <td width="50%"><a href="docs/assets/title.png"><img src="docs/assets/title.png" alt="Title and thumbnail lint output with a score of 98 out of 100"></a></td>
-  </tr>
-  <tr>
-    <td><b>Score a hook.</b> <code>hookscore.py</code> rated the selected hook 67 (WORKABLE) and identified specificity as its weakest property.</td>
-    <td><b>Lint a title and thumbnail.</b> <code>title.py</code> scored the selected pair 98/100 and warned about mobile truncation.</td>
-  </tr>
-  <tr>
-    <td><a href="docs/assets/demo.png"><img src="docs/assets/demo.png" alt="Drafting demo excerpt with five hook scores, the revision, and the selected title and thumbnail"></a></td>
-    <td><a href="docs/assets/skills.png"><img src="docs/assets/skills.png" alt="The eleven installed Pi skill paths"></a></td>
-  </tr>
-  <tr>
-    <td><b>Revise a draft.</b> The live demo shows the first pass, the revised ranking, and the final title and thumbnail pair.</td>
-    <td><b>Check skill discovery.</b> The real-home check found all 11 skills in the Pi skill directory.</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="docs/assets/hookscore.png"><picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/captures/hookscore-mobile.png">
+    <img src="docs/assets/captures/hookscore.png" width="680" alt="Hook score breakdown ending in a verdict of 67, WORKABLE.">
+  </picture></a>
+  <br>
+  <sub>In the recorded demo, <code>hookscore.py</code> rated the revised hook 67 (WORKABLE) and identified specificity as its weakest property.</sub>
+</p>
 
-## The eleven skills
+<p align="center">
+  <a href="docs/assets/title.png"><picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/captures/title-mobile.png">
+    <img src="docs/assets/captures/title.png" width="680" alt="Title and thumbnail lint output: 98 out of 100, with a warning about mobile truncation.">
+  </picture></a>
+  <br>
+  <sub>In the same demo, <code>title.py</code> scored the selected pair 98/100 and warned about mobile truncation.</sub>
+</p>
+
+<details>
+<summary>Recorded demo: first pass and revision</summary>
+
+<p align="center">
+  <a href="docs/assets/demo.png"><picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/captures/demo-mobile.png">
+    <img src="docs/assets/captures/demo.png" width="680" alt="Drafting demo excerpt with five hook scores, the revision, and the selected title and thumbnail.">
+  </picture></a>
+  <br>
+  <sub>The live demo notes show the first pass, the revised ranking, and the final title and thumbnail pair. Nothing was published.</sub>
+</p>
+
+</details>
+
+<a name="the-eleven-skills"></a>
+<h2 align="center">The eleven skills</h2>
+
+<p align="center">
+  <img src="docs/assets/art/eleven-skills.webp" width="540" alt="Eleven red and cream robots pose with film equipment: cameras, lights, a boom mic, a reel, and a clapperboard.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
 
 Use these names to ask for a specific skill when delegating. The agent reads the relevant `SKILL.md` before acting. See its [routing table](agents/agent-youtube.md) for the installed paths.
 
@@ -99,28 +114,57 @@ Use these names to ask for a specific skill when delegating. The agent reads the
 | `yt-shorts` | Finds and scripts Shorts from a longer video. | |
 | `yt-viral` | Finds niche outliers and explains what worked. | `swipe.py` |
 
-## How it works
+<details>
+<summary>Recorded Pi skill discovery</summary>
 
-```mermaid
-flowchart LR
-    Pi["Pi / Gentle Shell"] --> Agent["agent-youtube"]
-    Agent --> Voice["Creator voice profile"]
-    Agent --> Skills["11 yt-* skills / 6 Python tools"]
-    Agent --> Watch["watch-video: transcript and frames"]
-    Agent --> Public["yt-dlp: public listings and metadata"]
-    Agent --> MCP["TubeMaster MCP over stdio"]
-    MCP --> YouTube["YouTube account after manual OAuth login"]
-    Claude["Claude Code"] --> Skills
-```
+<p align="center">
+  <a href="docs/assets/skills.png"><picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/captures/skills-mobile.png">
+    <img src="docs/assets/captures/skills.png" width="680" alt="The eleven installed Pi skill paths.">
+  </picture></a>
+  <br>
+  <sub>The real-home check found all 11 skills in the Pi skill directory.</sub>
+</p>
 
-Claude Code gets its own copies of the skills. The subagent and MCP registration are installed in Gentle Shell.
+</details>
 
-## Getting started
+<a name="how-it-works"></a>
+<h2 align="center">How it works</h2>
 
-You need Linux or macOS, Bash, Git, Python 3, Node.js 20.9 or newer, and npm. The installer checks this before it changes anything and stops if one is missing. On macOS the system Bash is 3.2; install Bash 4 or newer (`brew install bash`) and run the scripts with it. To invoke the subagent, use Pi with Gentle Shell and access to a model.
+<p align="center">
+  <img src="docs/assets/art/how-it-works.webp" width="540" alt="A yellow marble stops at a red gate watched by a bulldog after a paper track past a funnel, scales, and scissors.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
+
+In Pi, Agent-Youtube reads the creator's voice profile and routes the request to the relevant skill. The agent can prepare and check drafts without Google OAuth. It uses TubeMaster for authenticated channel operations, and the operator install requires explicit confirmation before any channel change.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/workflow-dark.svg">
+    <img src="docs/assets/workflow-light.svg" width="397" alt="Delegate in Pi, read the voice profile and skill, prepare and check a draft. For an optional channel change, confirm it before using TubeMaster.">
+  </picture>
+  <br>
+  <sub>The drafting and approval flow, rendered from <a href="docs/assets/src/workflow/agent-youtube.workflow.json">the Archify source</a>.</sub>
+</p>
+
+For public listings and metadata the agent uses `yt-dlp`; for transcripts and frames it uses `watch-video`. Claude Code gets its own copies of the skills. The subagent and MCP registration are installed in Gentle Shell.
+
+<a name="getting-started"></a>
+<h2 align="center">Getting started</h2>
+
+<p align="center">
+  <img src="docs/assets/art/getting-started.webp" width="540" alt="A penguin in goggles fuels a rocket shaped like a red movie camera.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
+
+You need Linux or macOS, Bash 4 or newer, Git, Python 3, Node.js 20.9 or newer, and npm. The installer checks Git, Python 3, npm, and the Node.js version before it changes anything. On macOS the system Bash is 3.2; install Bash 4 or newer (`brew install bash`) and run the scripts with it. To invoke the subagent, use Pi with Gentle Shell and access to a model.
 
 ```bash
-git clone https://github.com/RamonsDka/agent-youtube ~/p/agent-youtube && cd ~/p/agent-youtube && bash install.sh
+git clone https://github.com/CalvoDevs/agent-youtube ~/p/agent-youtube
+cd ~/p/agent-youtube
+bash install.sh
 ```
 
 Fill in `~/.claude/youtube/voice.md` with your audience, voice, and claims policy. Start a new Pi session and check that `agent-youtube` appears in the subagent list. For video analysis, have `watch-video` and its `video-watcher` skill installed; `yt-dlp` is used for public listings and metadata. The installer does not install those tools or either host application.
@@ -165,7 +209,26 @@ Config files must be plain JSON. Comments and trailing commas are not supported;
 
 </details>
 
-## TubeMaster OAuth
+### Install with an AI assistant
+
+```text
+In a Linux or macOS shell, check for Bash 4+, Git, Python 3, Node.js 20.9+ and npm.
+Ask before cloning https://github.com/CalvoDevs/agent-youtube or running its installer.
+Clone to ~/p/agent-youtube and use bash install.sh from that checkout with default
+read-only permissions. The installer pins youtube-agent-skill and TubeMaster.
+Keep my existing files and configs; do not use --force or sign in to Google.
+Report the installer result and ask me to confirm that agent-youtube appears in
+a new Pi session. Leave the creator voice profile for me to fill in.
+```
+
+<a name="tubemaster-oauth"></a>
+<h2 align="center">TubeMaster OAuth</h2>
+
+<p align="center">
+  <img src="docs/assets/art/tubemaster.webp" width="540" alt="A badger locksmith holds a gold key beside a vault door with a film reel at its center.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
 
 Follow [TubeMaster's getting-started guide at the pinned revision](https://github.com/Gentleman-Programming/tubemaster/blob/a8497dcd50630c701c5dae5e5e17dfcc9e6819e9/docs/getting-started.md) to set up Google OAuth and create `vendor/tubemaster/.env.local` locally. Then sign in yourself:
 
@@ -177,12 +240,19 @@ npm run cli:video-metadata -- auth whoami
 
 The installer registers the MCP server without signing in. The server can list its tools before login; that list does not verify account or channel access. Use the upstream guide to select the expected write channel before proposing a channel change.
 
-## Usage
+<a name="usage"></a>
+<h2 align="center">Usage</h2>
 
-In Pi, ask the main agent to delegate a request by name. For example:
+<p align="center">
+  <img src="docs/assets/art/usage.webp" width="540" alt="A coral squid on a skateboard films itself on a ramp made of film strip.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
+
+After [installing](#getting-started), ask the main agent in Pi to delegate a request by name. The first example returns scored hooks and a title/thumbnail check; it does not touch your channel.
 
 > Delegate to `agent-youtube`: score five opening hooks for a video about using AI coding agents for 30 days. Then lint a title and thumbnail pair. Draft only.
-
+>
 > Delegate to `agent-youtube`: use this recording to draft timestamped chapters. Cite the timestamps and tell me if you only had the transcript.
 
 <details>
@@ -200,13 +270,27 @@ These examples use the default Pi skill directory. The same tools are in the Cla
 
 </details>
 
-## Safety
+<a name="safety"></a>
+<h2 align="center">Safety</h2>
 
-The agent must show the proposed change, target account and channel, and affected items before asking for explicit confirmation. That rule covers uploads (even private ones), publishing, metadata changes, scheduling, replies, and other channel mutations. If any detail changes, the agent must ask again. A tool confirmation token does not count as user approval. The agent is instructed to keep TubeMaster's channel, preview, and confirmation checks in place.
+<p align="center">
+  <img src="docs/assets/art/safety.webp" width="540" alt="A goose crossing guard raises a blank paddle in front of a cannon filled with film cans.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
+
+The agent must show the proposed change, target account and channel, and affected items before asking for explicit confirmation. That rule covers uploads (even private ones), publishing, metadata changes, scheduling, and other channel mutations. If any detail changes, the agent must ask again. A tool confirmation token does not count as user approval. The agent is instructed to keep TubeMaster's channel, preview, and confirmation checks in place. Comment replies are drafts for you to post.
 
 The agent must cite metric sources, label estimates, and say when data is missing. It must not invent numbers, read credentials, or use cookies or login with `yt-dlp`. Hook and title scores are local heuristics, not YouTube analytics.
 
-## Testing
+<a name="testing"></a>
+<h2 align="center">Testing</h2>
+
+<p align="center">
+  <img src="docs/assets/art/testing.webp" width="540" alt="A frog crash-test dummy sends a TV toward a wall of pillows while a mouse takes notes.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
 
 Provide local Git clones containing the pinned upstream commits and run from the project checkout:
 
@@ -221,15 +305,24 @@ The test creates temporary home and vendor directories and skips npm. It verifie
 <details>
 <summary>Installer test screenshot: three passing checks</summary>
 
-![Three passing installer checks from a temporary home, with npm skipped](docs/assets/install-test.png)
+<p align="center">
+  <a href="docs/assets/install-test.png"><picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/captures/install-test-mobile.png">
+    <img src="docs/assets/captures/install-test.png" width="680" alt="Three passing installer checks from a temporary home, with npm skipped.">
+  </picture></a>
+  <br>
+  <sub>Recorded installer output from an earlier test run. See <a href="docs/methodology.md#installer-integration-test">the test scope</a>.</sub>
+</p>
 
 </details>
 
-## Methodology
+<a name="methodology"></a>
+<h2 align="center">Methodology</h2>
 
-[How Agent-Youtube was built and verified](docs/methodology.md) separates the temporary-home test from the real installation and drafting demo. It also shows how to regenerate the screenshots and cover.
+[How Agent-Youtube was built and verified](docs/methodology.md) separates the temporary-home test from the real installation and drafting demo. It also shows how the original screenshots were rendered. See the [capture manifest](docs/assets/src/captures.md) for the README copies and the [art manifest](docs/assets/src/arte/README.md) for the new cover.
 
-## Uninstall
+<a name="uninstall"></a>
+<h2 align="center">Uninstall</h2>
 
 ```bash
 cd ~/p/agent-youtube
@@ -238,11 +331,42 @@ bash uninstall.sh
 
 Uninstall removes the JSON entries recorded in the manifest and backs up the configs it changes. It removes a skill only if it is a real directory identical to the hash the installer recorded in the manifest (the vendor copy is used only when no hash was recorded, so a missing or moved `vendor/` does not block it), and the agent file only if it still matches what was installed; it then removes `agents/` only if that is left empty. Modified or symlinked skills, a symlinked or modified agent file are kept. Each item is reported on stdout as `removed`, `unchanged`, `skipped (modified)`, or `skipped (symlink)`, and every skipped path is listed on stderr with its reason. When anything was kept, the final message says "some items were kept" (the exit code is still 0). Uninstall also keeps the voice profile, Git checkouts, backups, and unrelated entries. Use the same path overrides as the install, if any.
 
-## Credits
+<a name="credits"></a>
+<h2 align="center">Credits</h2>
 
-- Jake Schincariol's [youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill), MIT, pinned to [`a2feb2104981a375ffd4f87ee04f4f5344ac43c6`](https://github.com/jakeschincariol/youtube-agent-skill/tree/a2feb2104981a375ffd4f87ee04f4f5344ac43c6).
-- Gentleman Programming's [TubeMaster](https://github.com/Gentleman-Programming/tubemaster), MIT, pinned to [`a8497dcd50630c701c5dae5e5e17dfcc9e6819e9`](https://github.com/Gentleman-Programming/tubemaster/tree/a8497dcd50630c701c5dae5e5e17dfcc9e6819e9).
+<p align="center">
+  <img src="docs/assets/art/credits.webp" width="540" alt="Five animals bow under theater spotlights between red film-strip curtains.">
+  <br>
+  <sub>AI illustration from Google Flow.</sub>
+</p>
 
-## License
+### Upstream projects
 
-Agent-Youtube is released under the [MIT License](LICENSE). The upstream checkouts retain their own licenses and notices.
+- [youtube-agent-skill](https://github.com/jakeschincariol/youtube-agent-skill), by Jake Schincariol ([MIT](https://github.com/jakeschincariol/youtube-agent-skill/blob/a2feb2104981a375ffd4f87ee04f4f5344ac43c6/LICENSE)): the eleven skills and their Python tools, pinned to [a2feb21](https://github.com/jakeschincariol/youtube-agent-skill/tree/a2feb2104981a375ffd4f87ee04f4f5344ac43c6).
+- [TubeMaster](https://github.com/Gentleman-Programming/tubemaster), by Gentleman Programming ([MIT](https://github.com/Gentleman-Programming/tubemaster/blob/a8497dcd50630c701c5dae5e5e17dfcc9e6819e9/LICENSE)): the MCP server and OAuth CLI, pinned to [a8497dc](https://github.com/Gentleman-Programming/tubemaster/tree/a8497dcd50630c701c5dae5e5e17dfcc9e6819e9).
+
+### Artwork and documentation
+
+- [Google Flow](https://labs.google/fx/tools/flow), by Google ([service terms](https://policies.google.com/terms); artwork license not verified): the AI cover collage and section illustrations. See the [art manifest](docs/assets/src/arte/README.md) for prompts, outputs and local edits.
+- [CalvoDev](https://github.com/CalvoDevs) supplied original artwork (separate brand terms): the cover mark and Discord welcome illustration.
+- [Noto Sans](https://github.com/notofonts/latin-greek-cyrillic), by the Noto contributors ([SIL OFL 1.1](https://github.com/notofonts/latin-greek-cyrillic/blob/main/OFL.txt)): the cover lettering.
+- [Archify](https://github.com/tt-a1i/archify), by tt-a1i ([Apache-2.0](https://github.com/tt-a1i/archify/blob/d6b0f71f25a3337ed2fcd09c973cacf67be7baba/LICENSE)): the light and dark workflow exports.
+- [Creative Stack](https://github.com/CalvoDevs/Creative-stack), by CalvoDev ([MIT](docs/assets/src/workflow/style-workflow.py)): the compact workflow styling pass.
+- [Post-GitHub](https://github.com/CalvoDevs/post-github), by CalvoDev ([MIT](https://github.com/CalvoDevs/post-github/blob/main/LICENSE)): the README layout, diagram export recipe and documentation checks.
+- [Shields.io](https://shields.io/), by the Shields contributors (dual-licensed under [MIT](https://github.com/badges/shields/blob/master/LICENSE-MIT) and [Apache-2.0](https://github.com/badges/shields/blob/master/LICENSE-APACHE)): the header badges.
+
+<a name="license"></a>
+<h2 align="center">License</h2>
+
+Agent-Youtube is released under the [MIT License](LICENSE). The upstream checkouts retain their own licenses and notices. The CalvoDev brand artwork and Flow illustrations are separate from the code license.
+
+<a name="community"></a>
+<h2 align="center">Community</h2>
+
+Join [Discord](https://discord.gg/gbRjqCsv7), watch [YouTube](https://www.youtube.com/@Calvo-Dev), read the [Wiki](https://wiki.rdktech.us/), or find [CalvoDev on GitHub](https://github.com/CalvoDevs).
+
+<p align="center">
+  <a href="https://discord.gg/gbRjqCsv7"><img src="docs/brand/calvodev-community.jpg" width="600" alt="CalvoDev Discord welcome artwork with a cyan circuit-board portrait."></a>
+  <br>
+  <sub>Discord welcome artwork supplied by CalvoDev.</sub>
+</p>
